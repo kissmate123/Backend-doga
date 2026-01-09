@@ -1,0 +1,6 @@
+@Kiss_Mate_Backend_HostAddress = http://localhost:5030
+
+GET {{Kiss_Mate_Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
